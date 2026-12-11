@@ -17,7 +17,7 @@ class _RootShellState extends State<RootShell> {
 
   @override
   Widget build(BuildContext context) {
-    final pages = const [
+    const pages = [
       HomeScreen(),
       HistoryScreen(),
       StatsScreen(),
