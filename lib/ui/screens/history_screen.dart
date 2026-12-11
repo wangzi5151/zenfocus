@@ -85,7 +85,7 @@ class HistoryScreen extends StatelessWidget {
               style: const TextStyle(fontWeight: FontWeight.w600),
             ),
             subtitle: Text(
-              '${dayTotal} ${tr('分钟', 'min')} · ${daySessions.length} ${tr('个番茄', 'sessions')}',
+              '$dayTotal ${tr('分钟', 'min')} · ${daySessions.length} ${tr('个番茄', 'sessions')}',
               style: Theme.of(context).textTheme.labelSmall,
             ),
             children: daySessions.map((r) {

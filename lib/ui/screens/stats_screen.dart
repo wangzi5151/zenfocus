@@ -93,7 +93,7 @@ class _StatsScreenState extends State<StatsScreen> {
                       ],
                       selected: {_showWeekly},
                       onSelectionChanged: (s) => setState(() => _showWeekly = s.first),
-                      style: ButtonStyle(
+                      style: const ButtonStyle(
                         visualDensity: VisualDensity.compact,
                         tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                       ),

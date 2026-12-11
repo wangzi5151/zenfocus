@@ -43,9 +43,9 @@ class DialPainter extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(covariant DialPainter old) =>
-      old.progress != progress ||
-      old.isFocus != isFocus ||
-      old.color != color ||
-      old.trackColor != trackColor;
+  bool shouldRepaint(covariant DialPainter oldDelegate) =>
+      oldDelegate.progress != progress ||
+      oldDelegate.isFocus != isFocus ||
+      oldDelegate.color != color ||
+      oldDelegate.trackColor != trackColor;
 }
