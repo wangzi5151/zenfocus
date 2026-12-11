@@ -36,11 +36,11 @@ jobs:
 
       - run: flutter pub get
 
-      - name: Analyze
-        run: flutter analyze
-
       - name: Remove default test file
         run: rm -f test/widget_test.dart
+
+      - name: Analyze
+        run: flutter analyze
 
       - name: Test
         run: flutter test
